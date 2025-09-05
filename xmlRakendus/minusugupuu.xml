@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--jada-->
+<inimene saasta="1950">
+	<nimi>Zoja Gribanova</nimi>
+	<lapsed>
+		<inimene saasta="1978">
+			<nimi>Vitalii Sõtšjov</nimi>
+			<elukoht>Tallinn</elukoht>
+			<lapsed>
+				<inimene saasta="1998">
+					<nimi>German Sõtšjov</nimi>
+					<elukoht>Tallinn</elukoht>
+				</inimene>
+				<inimene saasta="2007">
+					<nimi>Gleb Sõtšjov</nimi>
+					<elukoht>Tallinn</elukoht>
+				</inimene>
+				<inimene saasta="2014">
+					<nimi>Nana Sõtšjova</nimi>
+					<elukoht>Tallinn</elukoht>
+				</inimene>
+			</lapsed>
+		</inimene>
+		<inimene saasta="1975">
+			<nimi>Aleksandr Sõtšjov</nimi>
+			<elukoht>Tallinn</elukoht>
+			<lapsed>
+				<inimene saasta="1995">
+					<nimi>Sergeri Sõtšjov</nimi>
+					<elukoht>ei on tundmatu</elukoht>
+				</inimene>
+				<inimene saasta="1993">
+					<nimi>Diana Sõtšjova</nimi>
+					<elukoht> ei on tundmatu</elukoht>
+				</inimene>
+			</lapsed>
+		</inimene>
+	</lapsed>
+
+</inimene>
+
